@@ -1,0 +1,18 @@
+{
+  "name": "peel-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.23.4"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "build": "node cli.mjs build",
+    "acceptance": "node cli.mjs acceptance"
+  },
+  "dependencies": {
+    "musl-sysroot-x86_64-linux-musl": "0.1.2",
+    "qemu-portable-linux-x64-musl": "0.2.1"
+  }
+}
